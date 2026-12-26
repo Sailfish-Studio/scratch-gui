@@ -1,4 +1,4 @@
-import ScratchStorage from '@turbowarp/scratch-storage';
+import ScratchStorage from '@failfish-studio/scratch-storage';
 
 import defaultProject from './default-project';
 
