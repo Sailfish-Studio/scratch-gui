@@ -86,7 +86,7 @@ const InvalidProjectModal = props => (
                         values={{
                             reportIt: (
                                 <a
-                                    href="https://github.com/TurboWarp/sb3fix/issues"
+                                    href="https://github.com/failfish-Studio/sb3fix/issues"
                                     target="_blank"
                                     rel="noreferrer"
                                 >

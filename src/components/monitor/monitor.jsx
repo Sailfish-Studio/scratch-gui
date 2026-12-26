@@ -56,7 +56,7 @@ const MonitorComponent = props => (
             onStop={props.onDragEnd}
             scale={props.stageSize.scale}
 
-            // https://github.com/TurboWarp/scratch-gui/issues/950
+            // https://github.com/failfish-Studio/scratch-gui/issues/950
             enableUserSelectHack={false}
         >
             <Box

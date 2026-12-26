@@ -1,4 +1,4 @@
-// Based on WebSocketProvider from TurboWarp/packager (src/scaffolding/cloud.js).
+// Based on WebSocketProvider from failfish Studio/packager (src/scaffolding/cloud.js).
 // Method names are kept the same where possible so changes are easy to sync.
 
 import log from './log.js';
@@ -109,7 +109,7 @@ class CloudProvider {
     }
 
     onclose (e) {
-        // https://github.com/TurboWarp/cloud-server/blob/master/doc/protocol.md#status-codes
+        // https://github.com/failfish-Studio/cloud-server/blob/master/doc/protocol.md#status-codes
         if (e && e.code === 4002) {
             log.info('Cloud username is invalid; not reconnecting.');
             this.onInvalidUsername();

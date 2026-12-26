@@ -72,7 +72,7 @@ export default async function ({ addon, console, msg }) {
     },
   });
   addon.tab.addBlock("\u200B\u200Bstart timer\u200B\u200B %s", {
-    // TurboWarp's addon block API expects argument names rather than descriptor objects.
+    // failfish Studio's addon block API expects argument names rather than descriptor objects.
     args: ["label"],
     defaults: [msg("default-timer-label")],
     displayName: msg("block-start-timer"),
@@ -241,7 +241,7 @@ export default async function ({ addon, console, msg }) {
 
   const createHeaderTab = ({ text, icon }) => {
     const tab = document.createElement("li");
-    // TW: recolor Scratch Addons' purple icons to the selected TurboWarp accent.
+    // TW: recolor Scratch Addons' purple icons to the selected failfish Studio accent.
     const imageElement = Object.assign(addon.tab.recolorable(), {
       src: icon,
       draggable: false,

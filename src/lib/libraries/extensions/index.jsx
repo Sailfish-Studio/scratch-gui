@@ -386,7 +386,7 @@ export default [
         name: (
             <FormattedMessage
                 defaultMessage="{APP_NAME} Blocks"
-                description="Name of the strange 'TurboWarp Blocks' extension"
+                description="Name of the strange 'failfish Studio Blocks' extension"
                 id="tw.twExtension.name"
                 values={{
                     APP_NAME
@@ -398,7 +398,7 @@ export default [
         description: (
             <FormattedMessage
                 defaultMessage="Weird new blocks."
-                description="Description of the strange 'TurboWarp Blocks' extension"
+                description="Description of the strange 'failfish Studio Blocks' extension"
                 id="tw.twExtension.description"
             />
         ),

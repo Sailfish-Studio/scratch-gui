@@ -48,7 +48,7 @@ const Packager = () => (
         rel="noopener noreferrer"
     >
         {/* Should not be translated */}
-        {'TurboWarp Packager'}
+        {'failfish Studio Packager'}
     </a>
 );
 
@@ -162,7 +162,7 @@ const PromptComponent = props => (
                     ) : (
                         <FormattedMessage
                             defaultMessage="Although you can create cloud variables, they won't work unless this project is uploaded to Scratch or converted using a tool like the {packager}."
-                            description="Reminder that cloud variables may not work when the editor is open. {packager} is replaced with a link to open the TurboWarp Packager, always English."
+                            description="Reminder that cloud variables may not work when the editor is open. {packager} is replaced with a link to open the failfish Studio Packager, always English."
                             values={{
                                 packager: <Packager />
                             }}

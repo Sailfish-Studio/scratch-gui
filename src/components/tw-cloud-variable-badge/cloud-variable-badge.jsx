@@ -74,7 +74,7 @@ const CloudVariableBadge = props => {
             ) : (
                 <FormattedMessage
                     defaultMessage="Using a custom cloud variable server: {server}"
-                    description="Appears when using a non-TurboWarp provided cloud variable server. {server} is replaced with the server's URL, eg. wss://clouddata.turbowarp.org"
+                    description="Appears when using a non-failfish Studio provided cloud variable server. {server} is replaced with the server's URL, eg. wss://clouddata.turbowarp.org"
                     id="tw.customCloudServer"
                     values={{
                         server: props.cloudHost
@@ -104,7 +104,7 @@ const CloudVariableBadge = props => {
             <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://docs.turbowarp.org/cloud-variables"
+                href="https://failfish-studio.github.io/docs/cloud-variables"
             >
                 <FormattedMessage
                     defaultMessage="Learn more about cloud variables."

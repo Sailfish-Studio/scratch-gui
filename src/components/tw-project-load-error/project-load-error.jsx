@@ -7,7 +7,7 @@ import {ProjectUnavailableLegalReasons, ProjectUnsharedError} from '../../lib/tw
 
 import styles from './project-load-error.css';
 
-const UNSHARED_DOCS = 'https://docs.turbowarp.org/unshared-projects';
+const UNSHARED_DOCS = 'https://failfish-studio.github.io/docs/unshared-projects';
 
 const isSafeURL = url => {
     try {

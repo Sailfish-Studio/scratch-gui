@@ -17,7 +17,7 @@ const decodeDataURI = dataURI => {
     if (contentType.endsWith(';base64')) {
         try {
             // A direct atob() mishandles international characters
-            // https://github.com/TurboWarp/scratch-gui/issues/1151
+            // https://github.com/failfish-Studio/scratch-gui/issues/1151
             return new TextDecoder().decode(base64ToArrayBuffer(data));
         } catch (e) {
             return dataURI;
